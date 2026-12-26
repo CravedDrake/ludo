@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Ludo — Voice test</title>
+  <link rel="stylesheet" href="base.css" />
+  <style>
+    main { max-width: 420px; margin: 0 auto; padding: 24px 16px; display: flex; flex-direction: column; gap: 16px; }
+    h1 { font-size: 1.4rem; }
+    #status { color: var(--text-2); }
+    #people li { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="brand" href="index.html">Ludo</a>
+    <h1>Voice chat test</h1>
+    <p id="status" role="status">Open this page on two devices and tap Join on both.</p>
+    <button class="btn btn--primary" id="join" type="button">Join voice</button>
+    <button class="btn btn--secondary" id="mute" type="button" hidden>Mute mic</button>
+    <button class="btn btn--danger" id="leave" type="button" hidden>Leave</button>
+    <ul id="people"></ul>
+  </main>
+  <script type="module" src="voice.js"></script>
+</body>
+</html>
